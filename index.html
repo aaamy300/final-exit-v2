@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مُنجِز — الخروج النهائي والخدمات العامة</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0B0D'/%3E%3Crect x='1' y='1' width='30' height='30' rx='6' fill='none' stroke='%23C9A227' stroke-opacity='.55'/%3E%3Ctext x='16' y='23' font-size='17' fill='%23EFDFA8' text-anchor='middle'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<meta name="description" content="نساعد المقيمين في السعودية على تقديم طلب الخروج النهائي ومتابعة حالته وتجهيز المتطلبات، بحسب نوع المعاملة وحالة كل طلب.">
+<!-- لا تُزال قبل الإطلاق: تُبقي الصفحة خارج نتائج البحث -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://aaamy300.github.io/final-exit-v2/">
+<meta property="og:title" content="مُنجِز — الخروج النهائي والخدمات العامة">
+<meta property="og:description" content="نساعد المقيمين في السعودية على تقديم طلب الخروج النهائي ومتابعة حالته وتجهيز المتطلبات.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:url" content="https://aaamy300.github.io/final-exit-v2/">
+<meta property="og:image" content="https://aaamy300.github.io/final-exit-v2/og.jpg">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="473">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0B0D;
+  --surface:#111116;
+  --surface-2:#15151B;
+  --stroke:rgba(255,255,255,.075);
+  --stroke-2:rgba(255,255,255,.12);
+  --gold:#C9A227;
+  --gold-soft:#EFDFA8;
+  --gold-line:rgba(201,162,39,.38);
+  --ink:#F7F4ED;
+  --body:#C7C2B8;
+  --muted:#9C978D;
+  --max:1140px;
+
+  --r-sm:12px; --r-md:16px; --r-lg:22px; --r-xl:28px;
+  --sh-1:0 1px 0 rgba(255,255,255,.04) inset, 0 18px 40px -28px rgba(0,0,0,.9);
+  --sh-2:0 1px 0 rgba(255,255,255,.06) inset, 0 28px 60px -30px rgba(0,0,0,1);
+  --sh-gold:0 24px 60px -32px rgba(201,162,39,.55);
+
+  --fs-eyebrow:.72rem;
+  --fs-sm:.86rem;
+  --fs-base:.96rem;
+  --fs-md:1.02rem;
+  --fs-lg:1.12rem;
+  --sec:60px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:Tajawal,Tahoma,Arial,sans-serif;font-weight:400;
+  font-size:16px;line-height:1.75;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(70% 45% at 82% -8%, rgba(201,162,39,.13), transparent 62%),
+    radial-gradient(50% 35% at 8% 4%, rgba(120,110,200,.06), transparent 70%);
+}
+main,header,footer{position:relative;z-index:1}
+img{max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:Almarai,Tajawal,sans-serif;font-weight:800;line-height:1.22;margin:0;letter-spacing:-.015em}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 18px}
+.grad{background:linear-gradient(96deg,#F3E6B8 4%,#D8B440 42%,#A8801A 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:60;transition:background .25s ease,border-color .25s ease,backdrop-filter .25s ease;border-bottom:1px solid transparent}
+.hdr.scrolled{background:rgba(11,11,13,.82);backdrop-filter:blur(14px) saturate(140%);border-bottom-color:var(--stroke)}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 18px;max-width:var(--max);margin:0 auto;transition:padding .25s ease}
+.hdr.scrolled .hdr-in{padding:8px 18px}
+.mark{display:flex;align-items:center;gap:10px;min-width:0}
+.mark-tile{
+  width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:10px;
+  background:linear-gradient(160deg,#1B1A14,#0E0E10);border:1px solid var(--gold-line);
+  color:var(--gold-soft);font-family:Almarai,sans-serif;font-size:17px;font-weight:800;
+  box-shadow:0 10px 24px -14px rgba(201,162,39,.7);
+}
+.mark-txt{display:flex;flex-direction:column;min-width:0}
+.mark-txt b{font-family:Almarai,sans-serif;font-size:17px;line-height:1.2}
+.mark-txt i{font-style:normal;font-size:9.5px;letter-spacing:.11em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:168px}
+.cta-sm{
+  flex:none;padding:9px 15px;border-radius:999px;font-size:var(--fs-sm);font-weight:500;
+  color:#12100A;background:linear-gradient(100deg,#E7CE7C,#C9A227);
+  box-shadow:0 10px 24px -14px rgba(201,162,39,.9);transition:transform .18s ease,filter .18s ease;
+}
+.cta-sm:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.navp{display:none}
+
+/* ---------- hero ---------- */
+.hero{padding:34px 0 40px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-40% -10% auto -10%;height:520px;pointer-events:none;
+  background:
+    radial-gradient(closest-side at 76% 30%, rgba(201,162,39,.16), transparent 78%),
+    radial-gradient(closest-side at 20% 10%, rgba(255,255,255,.05), transparent 80%);
+  filter:blur(4px);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(to right,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:96px 100%;
+  -webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent 78%);
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent 78%);
+}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;gap:0}
+.hero-card{
+  display:none;position:relative;border-radius:var(--r-xl);padding:22px;
+  border:1px solid var(--gold-line);
+  background:
+    radial-gradient(120% 100% at 100% 0%,rgba(201,162,39,.15),transparent 58%),
+    linear-gradient(180deg,rgba(23,22,17,.95),rgba(14,14,18,.95));
+  box-shadow:var(--sh-2);
+  backdrop-filter:blur(6px);
+}
+.hero-card .hc-label{display:block;font-size:var(--fs-eyebrow);letter-spacing:.16em;color:var(--gold);margin:0 0 14px}
+.hero-card ul{display:grid;gap:2px;margin:0 0 16px}
+.hero-card li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--stroke)}
+.hero-card li:first-child{border-top:0}
+.hero-card .hc-name{font-size:var(--fs-sm);color:var(--body);line-height:1.5}
+.hero-card .hc-name small{display:block;font-size:11px;color:var(--muted);letter-spacing:0}
+.hero-card .hc-price{font-family:Almarai,sans-serif;font-size:1.25rem;color:var(--gold-soft);white-space:nowrap}
+.hero-card .hc-price i{font-style:normal;font-family:Tajawal,sans-serif;font-size:11px;color:var(--muted);margin-inline-start:4px}
+.hero-card .btn{width:100%;min-height:48px;font-size:var(--fs-sm)}
+.hero-card .hc-note{font-size:11.5px;color:var(--muted);margin:12px 0 0;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:var(--fs-eyebrow);letter-spacing:.16em;color:var(--gold-soft);
+  padding:6px 13px;border-radius:999px;border:1px solid var(--gold-line);background:rgba(201,162,39,.07);margin:0 0 18px}
+.eyebrow .dot{width:5px;height:5px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.18)}
+h1{font-size:clamp(2.05rem,8.4vw,4.1rem);line-height:1.12;letter-spacing:-.03em;margin:0 0 16px;text-wrap:balance}
+h1 span{display:block}
+.lead{font-size:var(--fs-md);line-height:1.85;color:var(--body);max-width:46ch;margin:0 0 26px}
+.hero-cta{display:flex;flex-direction:column;gap:10px;margin:0 0 26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:14px 24px;
+  border-radius:999px;font-size:var(--fs-base);font-weight:500;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease,color .18s ease;
+}
+.btn-gold{background:linear-gradient(100deg,#EBD483,#C9A227);color:#12100A;font-weight:700;box-shadow:0 16px 34px -18px rgba(201,162,39,.95)}
+.btn-gold:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn-line{border-color:var(--stroke-2);color:var(--ink);background:rgba(255,255,255,.02)}
+.btn-line:hover{border-color:var(--gold-line);color:var(--gold-soft);background:rgba(201,162,39,.06)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{display:flex;align-items:center;gap:8px;font-size:var(--fs-sm);color:var(--body);
+  padding:8px 13px;border-radius:999px;border:1px solid var(--stroke);background:rgba(255,255,255,.025)}
+.chips li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
+
+/* ---------- section shell ---------- */
+.sec{padding:var(--sec) 0;position:relative}
+.sec + .sec{border-top:1px solid var(--stroke)}
+.eyebrow-2{font-size:var(--fs-eyebrow);letter-spacing:.18em;color:var(--gold);margin:0 0 12px;display:block}
+.sec-head{margin:0 0 26px;max-width:56ch}
+.sec-head h2{font-size:clamp(1.65rem,6.4vw,2.5rem);margin:0 0 10px}
+.sec-head p{color:var(--muted);font-size:var(--fs-base);line-height:1.8}
+
+/* ---------- cards ---------- */
+.card{
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));
+  border:1px solid var(--stroke);border-radius:var(--r-lg);padding:22px;
+  box-shadow:var(--sh-1);
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.card:hover{transform:translateY(-3px);border-color:rgba(201,162,39,.34);box-shadow:var(--sh-2)}
+.card .num{font-family:Almarai,sans-serif;font-size:11px;letter-spacing:.16em;color:var(--gold);display:block;margin:0 0 12px}
+.card h3{font-size:var(--fs-lg);margin:0 0 8px;font-weight:700}
+.card p{font-size:var(--fs-sm);color:var(--muted);line-height:1.8}
+.link{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-size:var(--fs-sm);font-weight:500;color:var(--gold-soft)}
+.link::after{content:"←";transition:transform .18s ease}
+.link:hover::after{transform:translateX(-3px)}
+.grid-1{display:grid;gap:12px}
+
+/* ---------- pricing ---------- */
+.price-note{
+  font-size:var(--fs-sm);color:var(--gold-soft);line-height:1.8;
+  border:1px solid var(--gold-line);border-radius:var(--r-md);
+  padding:13px 16px;margin:0 0 18px;background:linear-gradient(100deg,rgba(201,162,39,.09),rgba(201,162,39,.02));
+}
+.featured{
+  position:relative;border-radius:var(--r-xl);padding:1px;margin:0 0 14px;
+  background:linear-gradient(150deg,rgba(201,162,39,.85),rgba(201,162,39,.18) 38%,rgba(255,255,255,.06) 70%,rgba(201,162,39,.45));
+  box-shadow:var(--sh-gold);
+}
+.featured-in{
+  border-radius:calc(var(--r-xl) - 1px);padding:22px;
+  background:
+    radial-gradient(120% 90% at 88% 0%,rgba(201,162,39,.16),transparent 58%),
+    linear-gradient(180deg,#16150F,#101014 62%);
+}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:var(--fs-eyebrow);letter-spacing:.12em;color:#141006;
+  background:linear-gradient(100deg,#EFDFA8,#C9A227);padding:5px 11px;border-radius:999px;font-weight:700;margin:0 0 14px}
+.featured h3{font-size:clamp(1.15rem,4.6vw,1.5rem);margin:0 0 10px}
+.featured p{color:var(--body);font-size:var(--fs-sm);line-height:1.85}
+.pf-price{display:flex;align-items:flex-end;gap:10px;margin:18px 0 4px}
+.pf-num{font-family:Almarai,sans-serif;font-size:clamp(2.6rem,13vw,3.6rem);line-height:.9;letter-spacing:-.02em;
+  background:linear-gradient(170deg,#FBF2D0,#D8B440 60%,#A8801A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pf-cur{font-size:var(--fs-base);color:var(--gold-soft);padding-bottom:6px}
+.pf-split{display:block;font-size:var(--fs-sm);color:var(--muted);margin:0 0 18px}
+.pf-cta{width:100%}
+
+.pgrid{display:grid;gap:12px}
+.pcard{
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));
+  border:1px solid var(--stroke);border-radius:var(--r-lg);padding:20px;
+  box-shadow:var(--sh-1);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.pcard:hover{transform:translateY(-3px);border-color:rgba(201,162,39,.34);box-shadow:var(--sh-2)}
+.pcard h3{font-size:1rem;font-weight:700;margin:0 0 6px;line-height:1.5}
+.pcard p{font-size:var(--fs-sm);color:var(--muted);line-height:1.75;margin:0 0 14px}
+.prow{display:flex;align-items:baseline;gap:8px}
+.pnum{font-family:Almarai,sans-serif;font-size:2.1rem;line-height:1;color:var(--gold-soft);letter-spacing:-.01em}
+.pcur{font-size:var(--fs-sm);color:var(--muted)}
+.psplit{display:block;font-size:var(--fs-sm);color:var(--body);margin:8px 0 0;line-height:1.7}
+.pcard .btn{width:100%;min-height:48px;margin-top:16px;font-size:var(--fs-sm);border-color:var(--stroke-2);background:rgba(255,255,255,.025);color:var(--ink)}
+.pcard .btn:hover{border-color:var(--gold-line);color:var(--gold-soft);background:rgba(201,162,39,.08)}
+
+/* ---------- paths ---------- */
+.paths{display:grid;gap:10px}
+.path{
+  display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:var(--r-md);
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));border:1px solid var(--stroke);
+  transition:transform .18s ease,border-color .18s ease,background .18s ease;
+}
+.path:hover{transform:translateY(-2px);border-color:rgba(201,162,39,.4);background:var(--surface-2)}
+.path .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  font-family:Almarai,sans-serif;font-size:13px;color:var(--gold-soft);
+  border:1px solid var(--gold-line);background:rgba(201,162,39,.08)}
+.path .txt{flex:1;min-width:0}
+.path h3{font-size:var(--fs-base);font-weight:500;font-family:Tajawal,sans-serif;margin:0 0 2px}
+.path p{font-size:var(--fs-sm);color:var(--muted);line-height:1.65}
+.path .ar{flex:none;color:var(--gold);font-size:15px;opacity:.75;transition:transform .18s ease,opacity .18s ease}
+.path:hover .ar{transform:translateX(-3px);opacity:1}
+
+/* ---------- why ---------- */
+.why{display:grid;gap:12px}
+.why li{
+  padding:18px;border-radius:var(--r-md);border:1px solid var(--stroke);
+  background:linear-gradient(180deg,rgba(255,255,255,.022),rgba(255,255,255,0));
+}
+.why .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;margin:0 0 12px;
+  background:rgba(201,162,39,.1);border:1px solid var(--gold-line);color:var(--gold-soft);font-size:12px}
+.why h3{font-size:var(--fs-base);font-weight:500;font-family:Tajawal,sans-serif;margin:0 0 4px}
+.why p{font-size:var(--fs-sm);color:var(--muted);line-height:1.75}
+
+/* ---------- steps ---------- */
+.steps{display:grid;gap:0;position:relative}
+.steps li{position:relative;padding:0 0 24px 0;display:grid;grid-template-columns:auto 1fr;gap:14px}
+.steps li:last-child{padding-bottom:0}
+.steps .n{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;
+  font-family:Almarai,sans-serif;font-size:14px;color:var(--gold-soft);
+  background:linear-gradient(160deg,#1C1A12,#111114);border:1px solid var(--gold-line);
+}
+.steps li::before{content:"";position:absolute;top:38px;bottom:0;right:18px;width:1px;
+  background:linear-gradient(to bottom,var(--gold-line),rgba(201,162,39,.06))}
+.steps li:last-child::before{display:none}
+.steps h3{font-size:var(--fs-base);font-weight:500;font-family:Tajawal,sans-serif;margin:6px 0 3px}
+.steps p{font-size:var(--fs-sm);color:var(--muted);line-height:1.75}
+
+/* ---------- banner ---------- */
+.banner{
+  position:relative;overflow:hidden;border-radius:var(--r-xl);padding:26px 22px;
+  border:1px solid var(--gold-line);
+  background:
+    radial-gradient(120% 120% at 100% 0%,rgba(201,162,39,.2),transparent 55%),
+    linear-gradient(180deg,#15140F,#0E0E11);
+  box-shadow:var(--sh-2);
+}
+.banner h2{font-size:clamp(1.4rem,5.4vw,2rem);margin:0 0 10px}
+.banner p{color:var(--body);font-size:var(--fs-base);line-height:1.85;margin:0 0 16px;max-width:48ch}
+.banner ul{display:grid;gap:9px;margin:0 0 20px}
+.banner li{display:flex;gap:9px;font-size:var(--fs-sm);color:var(--body);line-height:1.7}
+.banner li::before{content:"";flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:var(--gold)}
+.banner .btn{width:100%}
+
+/* ---------- contact ---------- */
+.contact-box{text-align:center;padding:8px 0}
+.contact-box h2{font-size:clamp(1.6rem,6.2vw,2.3rem);margin:0 0 12px}
+.contact-box p{color:var(--body);font-size:var(--fs-base);line-height:1.9;max-width:52ch;margin:0 auto 24px}
+.contact-cta{display:flex;flex-direction:column;gap:10px;max-width:420px;margin:0 auto}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:10px}
+.faq details{border:1px solid var(--stroke);border-radius:var(--r-md);background:rgba(255,255,255,.02);transition:border-color .18s ease,background .18s ease}
+.faq details[open]{border-color:rgba(201,162,39,.3);background:rgba(201,162,39,.04)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;
+  padding:16px 18px;font-size:var(--fs-base);font-weight:500;font-family:Tajawal,sans-serif;line-height:1.6}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);
+  transform:rotate(45deg);transition:transform .2s ease;margin-top:-4px}
+.faq details[open] summary::after{transform:rotate(-135deg);margin-top:2px}
+.faq .a{padding:0 18px 16px;font-size:var(--fs-sm);color:var(--muted);line-height:1.85}
+
+/* ---------- footer ---------- */
+.ft{border-top:1px solid var(--stroke);padding:34px 0 28px;background:#08080A}
+.ft-brand{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+.ft-brand b{font-family:Almarai,sans-serif;font-size:17px}
+.ft p{font-size:var(--fs-sm);color:var(--muted);line-height:1.8;max-width:44ch}
+.ft-cols{display:grid;gap:22px;margin:26px 0 0}
+.ft h4{font-size:10.5px;letter-spacing:.16em;color:var(--gold);margin:0 0 10px;font-weight:500}
+.ft li{margin:0 0 7px}
+.ft a{font-size:var(--fs-sm);color:#BDB8AD;transition:color .18s ease}
+.ft a:hover{color:var(--gold-soft)}
+.ft-btm{margin-top:26px;padding-top:16px;border-top:1px solid var(--stroke);
+  display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;font-size:var(--fs-sm);color:var(--muted)}
+
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.modal .bd{position:absolute;inset:0;background:rgba(0,0,0,.76);backdrop-filter:blur(3px)}
+.modal .card-m{position:relative;width:100%;max-width:560px;max-height:86vh;overflow:auto;padding:26px 22px;
+  border-radius:var(--r-lg);border:1px solid var(--gold-line);background:linear-gradient(180deg,#15151A,#0F0F12)}
+.modal h3{font-size:1.15rem;margin:0 0 12px;color:var(--gold-soft)}
+.modal li{font-size:var(--fs-sm);color:var(--body);line-height:1.85;margin:0 0 9px;padding-inline-start:14px;position:relative}
+.modal li::before{content:"";position:absolute;right:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.modal .x{position:absolute;top:12px;left:12px;width:32px;height:32px;border-radius:50%;cursor:pointer;
+  background:none;border:1px solid var(--stroke-2);color:var(--gold-soft);font-size:13px}
+
+/* ---------- reveal ---------- */
+.r{opacity:0;transform:translateY(14px);transition:opacity .6s cubic-bezier(.2,.7,.3,1),transform .6s cubic-bezier(.2,.7,.3,1)}
+.r.in{opacity:1;transform:none}
+
+@media(min-width:720px){
+  :root{--sec:88px}
+  .wrap{padding:0 26px}
+  .hero{padding:56px 0 52px}
+  .hero-cta{flex-direction:row;align-items:center}
+  .hero-cta .btn{min-width:210px}
+  .grid-1{grid-template-columns:1fr 1fr;gap:14px}
+  .pgrid{grid-template-columns:1fr 1fr;gap:14px}
+  .paths{grid-template-columns:1fr 1fr;gap:12px}
+  .why{grid-template-columns:1fr 1fr;gap:14px}
+  .steps{grid-template-columns:repeat(4,1fr);column-gap:22px}
+  .steps li{padding:0;grid-template-columns:1fr;gap:0}
+  .steps li::before{top:19px;right:auto;left:0;width:100%;height:1px;bottom:auto;
+    background:linear-gradient(to left,var(--gold-line),rgba(201,162,39,.05))}
+  .steps li:last-child::before{display:block;width:100%}
+  .steps h3{margin:14px 0 4px}
+  .featured-in{padding:30px 30px 28px}
+  .featured-in{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
+  .pf-cta{width:auto;min-width:100%}
+  .banner{padding:40px 38px}
+  .banner .btn{width:auto;min-width:240px}
+  .contact-cta{flex-direction:row;justify-content:center;max-width:none}
+  .contact-cta .btn{min-width:230px}
+  .ft-cols{grid-template-columns:1.6fr 1fr 1fr}
+  .hero-grid{grid-template-columns:1.35fr .65fr;align-items:center;gap:44px}
+  .hero-card{display:block}
+  .navp{display:flex;gap:6px}
+  .navp a{padding:8px 13px;border-radius:999px;font-size:var(--fs-sm);color:var(--muted);transition:color .18s ease,background .18s ease}
+  .navp a:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+  .hdr-in{padding:13px 26px}
+  .hdr.scrolled .hdr-in{padding:9px 26px}
+}
+@media(min-width:1000px){
+  .why{grid-template-columns:repeat(3,1fr)}
+  .why li:first-child{grid-column:span 1}
+}
+@media(max-width:719px){
+  .navp{display:flex;order:3;width:100%;gap:4px;overflow-x:auto;padding:6px 0 2px;margin-top:6px;
+    border-top:1px solid var(--stroke);scrollbar-width:none}
+  .navp::-webkit-scrollbar{display:none}
+  .navp a{white-space:nowrap;font-size:var(--fs-sm);color:var(--muted);padding:6px 10px;border-radius:999px}
+  .navp a:active{background:rgba(255,255,255,.05)}
+  .hdr-in{flex-wrap:wrap}
+  .mark-txt i{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+  .r{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="mark" href="#top" aria-label="مُنجِز — الرئيسية">
+      <span class="mark-tile">م</span>
+      <span class="mark-txt"><b>مُنجِز</b><i>للخروج النهائي والخدمات العامة</i></span>
+    </a>
+    <nav class="navp" aria-label="أقسام الصفحة">
+      <a href="#services">خدماتنا</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#steps">خطوات الطلب</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </nav>
+    <a class="cta-sm" href="https://m.me/61597157272596" target="_blank" rel="noopener">راسلنا</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>خدمة مستقلة · المملكة العربية السعودية</p>
+    <h1><span>الخروج النهائي</span><span class="grad">بإجراء واضح ومتابعة.</span></h1>
+    <p class="lead">نساعد المقيمين في السعودية على تقديم طلب الخروج النهائي ومتابعة حالته وتجهيز المتطلبات، بحسب نوع المعاملة وحالة كل طلب.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="https://m.me/61597157272596?ref=start" target="_blank" rel="noopener">ابدأ طلبك الآن</a>
+      <a class="btn btn-line" href="https://m.me/61597157272596" target="_blank" rel="noopener">راسلنا عبر رسائل الصفحة</a>
+    </div>
+    <ul class="chips">
+      <li>لجميع الجنسيات المقيمة في المملكة</li>
+      <li>خدمة مستقلة غير حكومية</li>
+      <li>متابعة لحالة الطلب والمستجدات</li>
+    </ul>
+    </div>
+
+    <aside class="hero-card" aria-label="أبرز الأسعار">
+      <span class="hc-label">أبرز الأسعار</span>
+      <ul>
+        <li><span class="hc-name">تقديم طلب خروج نهائي جديد<small>دفعة واحدة</small></span><span class="hc-price">150<i>ريال</i></span></li>
+        <li><span class="hc-name">متابعة الرقم الصادر<small>100 مقدمًا + 100 عند الاستلام</small></span><span class="hc-price">200<i>ريال</i></span></li>
+        <li><span class="hc-name">الخدمة الكاملة<small>تقديم الطلب + متابعة بعد رسالة الخروج</small></span><span class="hc-price">300<i>ريال</i></span></li>
+      </ul>
+      <a class="btn btn-line" href="https://m.me/61597157272596?ref=start" target="_blank" rel="noopener">اطلب عبر ماسنجر</a>
+      <p class="hc-note">بقية الخدمات وأسعارها في قسم «أسعار الخدمات».</p>
+    </aside>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head r">
+      <span class="eyebrow-2">الخدمات</span>
+      <h2>خدماتنا</h2>
+      <p>خدمات الخروج النهائي التي نقدمها للمقيمين في المملكة، كل خدمة بسعرها الموضح أدناه.</p>
+    </div>
+    <div class="grid-1">
+      <article class="card r">
+        <span class="num">01</span>
+        <h3>تقديم طلب خروج نهائي جديد</h3>
+        <p>تجهيز نموذج مصدق مع خطاب موجه لمكتب العمل والأوراق اللازمة شامل رفع الطلب.</p>
+        <a class="link" href="https://m.me/61597157272596?ref=new-request" target="_blank" rel="noopener">اطلب: تقديم طلب خروج نهائي جديد</a>
+      </article>
+      <article class="card r">
+        <span class="num">02</span>
+        <h3>متابعة طلبات الخروج النهائي المتأخرة</h3>
+        <p>فحص الطلب المرفوع والتأكد من اكتمال الأوراق والمتابعة حتى الموافقة.</p>
+        <a class="link" href="https://m.me/61597157272596?ref=delayed-request" target="_blank" rel="noopener">اطلب: متابعة طلبات الخروج النهائي المتأخرة</a>
+      </article>
+      <article class="card r">
+        <span class="num">03</span>
+        <h3>المساعدة في متابعة الرقم الصادر</h3>
+        <p>متابعة الرقم الصادر وحالة الطلب حتى استلامه.</p>
+        <a class="link" href="https://m.me/61597157272596?ref=issued-number" target="_blank" rel="noopener">اطلب: المساعدة في متابعة الرقم الصادر</a>
+      </article>
+      <article class="card r">
+        <span class="num">04</span>
+        <h3>تسليم الأوراق للوافدين</h3>
+        <p>تسليم أوراق الطلب إلى إدارة الوافدين التابع لها الشخص، مع متابعة الطلب بعد التسليم.</p>
+        <a class="link" href="https://m.me/61597157272596?ref=wafideen-delivery" target="_blank" rel="noopener">اطلب: تسليم الأوراق للوافدين</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="pricing">
+  <div class="wrap">
+    <div class="sec-head r">
+      <span class="eyebrow-2">الأسعار</span>
+      <h2>أسعار الخدمات</h2>
+      <p>سعر واضح لكل خدمة، وبعض الخدمات تُدفع على مرحلتين: دفعة عند البدء ودفعة عند استلام الرقم الصادر أو بعد رسالة الخروج.</p>
+    </div>
+
+    <p class="price-note r">الأسعار بالريال السعودي. نؤكد معك الخدمة المناسبة لحالتك قبل أي دفع.</p>
+
+    <div class="featured r">
+      <div class="featured-in">
+        <div>
+          <span class="badge">الخدمة الكاملة</span>
+          <h3>تقديم طلب خروج نهائي جديد مع المتابعة الكاملة</h3>
+          <p>تجهيز النموذج المصدق مع خطاب موجه لمكتب العمل والأوراق اللازمة ورفع الطلب، ثم متابعة مستمرة بعد رسالة الخروج حتى وصول الرقم الصادر وإبلاغك بكل مستجد.</p>
+        </div>
+        <div>
+          <div class="pf-price"><span class="pf-num">300</span><span class="pf-cur">ريال</span></div>
+          <span class="pf-split">150 لتقديم الطلب + 150 للمتابعة بعد رسالة الخروج</span>
+          <a class="btn btn-gold pf-cta" href="https://m.me/61597157272596?ref=new-request-followup" target="_blank" rel="noopener">اطلب: تقديم الطلب مع المتابعة الكاملة</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pgrid">
+      <article class="pcard r">
+        <h3>تقديم طلب خروج نهائي جديد</h3>
+        <p>تجهيز نموذج مصدق مع خطاب موجه لمكتب العمل والأوراق اللازمة شامل رفع الطلب.</p>
+        <div class="prow"><span class="pnum">150</span><span class="pcur">ريال</span></div>
+        <span class="psplit">دفعة واحدة</span>
+        <a class="btn" href="https://m.me/61597157272596?ref=new-request" target="_blank" rel="noopener">اطلب: تقديم طلب خروج نهائي جديد</a>
+      </article>
+
+      <article class="pcard r">
+        <h3>متابعة الرقم الصادر</h3>
+        <p>متابعة الرقم الصادر وحالة الطلب حتى استلامه.</p>
+        <div class="prow"><span class="pnum">200</span><span class="pcur">ريال · الإجمالي</span></div>
+        <span class="psplit">100 مقدمًا + 100 عند استلام الرقم الصادر</span>
+        <a class="btn" href="https://m.me/61597157272596?ref=issued-number" target="_blank" rel="noopener">اطلب: متابعة الرقم الصادر</a>
+      </article>
+
+      <article class="pcard r">
+        <h3>تسليم الأوراق للوافدين</h3>
+        <p>تسليم أوراق الطلب إلى إدارة الوافدين التابع لها الشخص، مع متابعة كاملة للطلب بعد التسليم.</p>
+        <div class="prow"><span class="pnum">200</span><span class="pcur">ريال · الإجمالي</span></div>
+        <span class="psplit">100 مقدمًا + 100 بعد رسالة الخروج</span>
+        <a class="btn" href="https://m.me/61597157272596?ref=wafideen-delivery" target="_blank" rel="noopener">اطلب: تسليم الأوراق للوافدين</a>
+      </article>
+
+      <article class="pcard r">
+        <h3>فحص طلب مرفوع ومتابعته حتى الموافقة</h3>
+        <p>التأكد من اكتمال الأوراق والمتابعة حتى الموافقة على الطلب.</p>
+        <div class="prow"><span class="pnum">100</span><span class="pcur">ريال</span></div>
+        <span class="psplit">دفعة واحدة</span>
+        <a class="btn" href="https://m.me/61597157272596?ref=delayed-request" target="_blank" rel="noopener">اطلب: فحص طلب مرفوع ومتابعته حتى الموافقة</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="path">
+  <div class="wrap">
+    <div class="sec-head r">
+      <span class="eyebrow-2">ابدأ من هنا</span>
+      <h2>اختر مسار طلبك</h2>
+      <p>اختر الأقرب لحالتك، واذكر نوع الخدمة التي تحتاجها في رسالتك.</p>
+    </div>
+    <div class="paths">
+      <a class="path r" href="https://m.me/61597157272596?ref=new-request" target="_blank" rel="noopener">
+        <span class="n">١</span>
+        <span class="txt"><h3>لم أقدم طلبًا بعد</h3><p>أريد بدء طلب خروج نهائي جديد ومراجعة حالتي أولًا.</p></span>
+        <span class="ar" aria-hidden="true">←</span>
+      </a>
+      <a class="path r" href="https://m.me/61597157272596?ref=delayed-request" target="_blank" rel="noopener">
+        <span class="n">٢</span>
+        <span class="txt"><h3>قدمت والطلب متأخر</h3><p>قدمت من قبل ولم يصلني تحديث واضح حتى الآن.</p></span>
+        <span class="ar" aria-hidden="true">←</span>
+      </a>
+      <a class="path r" href="https://m.me/61597157272596?ref=issued-number" target="_blank" rel="noopener">
+        <span class="n">٣</span>
+        <span class="txt"><h3>أنتظر الرقم الصادر</h3><p>أحتاج مساعدة في متابعة الرقم الصادر وحالة الطلب.</p></span>
+        <span class="ar" aria-hidden="true">←</span>
+      </a>
+      <a class="path r" href="https://m.me/61597157272596?ref=unsure" target="_blank" rel="noopener">
+        <span class="n">٤</span>
+        <span class="txt"><h3>لست متأكدًا من حالتي</h3><p>أشرح حالتي باختصار ونحدد الخدمة المناسبة قبل أي دفع.</p></span>
+        <span class="ar" aria-hidden="true">←</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="sec-head r">
+      <span class="eyebrow-2">لماذا نحن</span>
+      <h2>لماذا تختار خدماتنا؟</h2>
+      <p>لأننا نلتزم بتقديم خدمة احترافية في متابعة معاملاتك.</p>
+    </div>
+    <ul class="why">
+      <li class="r"><span class="ic" aria-hidden="true">◆</span><h3>متابعة مستمرة للمعاملة</h3><p>نتابع حالة معاملتك ونبلغك بالمستجدات التي تصلنا.</p></li>
+      <li class="r"><span class="ic" aria-hidden="true">◆</span><h3>سهولة التواصل وتقديم الطلب</h3><p>راسل الصفحة واذكر حالتك، وسنتواصل معك بعد مراجعة طلبك.</p></li>
+      <li class="r"><span class="ic" aria-hidden="true">◆</span><h3>توضيح المتطلبات والإجراءات</h3><p>نوضح لك المتطلبات والإجراءات قبل كل خطوة.</p></li>
+      <li class="r"><span class="ic" aria-hidden="true">◆</span><h3>الاهتمام بسرية بيانات العملاء</h3><p>نستخدم بياناتك لمعالجة طلبك والتواصل معك، ولا نطلب وثائق حساسة في أول رسالة.</p></li>
+      <li class="r"><span class="ic" aria-hidden="true">◆</span><h3>وضوح قبل البدء</h3><p>نوضح لك الخدمة المناسبة والتكلفة وطريقة الدفع قبل بدء التنفيذ.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="steps">
+  <div class="wrap">
+    <div class="sec-head r">
+      <span class="eyebrow-2">خطوات الطلب</span>
+      <h2>أربع خطوات واضحة</h2>
+      <p>من أول رسالة حتى معرفة حالة المعاملة.</p>
+    </div>
+    <ol class="steps">
+      <li class="r"><span class="n">01</span><div><h3>راسلنا عبر رسائل الصفحة</h3><p>اذكر جنسيتك ومدينة إقامتك ووصفًا مختصرًا لحالتك.</p></div></li>
+      <li class="r"><span class="n">02</span><div><h3>تأكيد التفاصيل والتكلفة</h3><p>نتواصل معك لتأكيد حالتك والخدمة والتكلفة وطريقة الدفع قبل البدء.</p></div></li>
+      <li class="r"><span class="n">03</span><div><h3>طلب المستندات عند الحاجة</h3><p>إذا احتاجت حالتك مستندات، سنوضح المطلوب تحديدًا وطريقة إرساله الآمنة.</p></div></li>
+      <li class="r"><span class="n">04</span><div><h3>متابعة الحالة وإبلاغك بالمستجدات</h3><p>نتابع حالة معاملتك ونبلغك بما يصلنا من مستجدات.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="delayed">
+  <div class="wrap">
+    <div class="banner r">
+      <h2>هل لديك طلب خروج نهائي متأخر؟</h2>
+      <p>إذا تأخر طلبك أو لم يصلك رقم الصادر، أرسل تفاصيل حالتك وسنراجع إمكانية متابعته معك.</p>
+      <ul>
+        <li>نتابع طلبك المتأخر ونستفسر عن حالته.</li>
+        <li>نساعدك في متابعة الرقم الصادر عند توفره.</li>
+        <li>نبلغك بالمستجدات التي تصلنا عن حالة طلبك.</li>
+      </ul>
+      <a class="btn btn-gold" href="https://m.me/61597157272596?ref=delayed-request" target="_blank" rel="noopener">اطلب المساعدة الآن</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="request">
+  <div class="wrap">
+    <div class="contact-box r">
+      <span class="eyebrow-2">التواصل</span>
+      <h2>اطلب عبر ماسنجر</h2>
+      <p>اكتب في رسالتك نوع الخدمة التي تحتاجها ومدينتك وجنسيتك ووصفًا مختصرًا لحالتك، وسنؤكد معك التكلفة قبل أي دفع.</p>
+      <div class="contact-cta">
+        <a class="btn btn-gold" href="https://m.me/61597157272596?ref=start" target="_blank" rel="noopener">راسلنا عبر رسائل الصفحة</a>
+        <a class="btn btn-line" href="https://m.me/61597157272596?ref=new-request" target="_blank" rel="noopener">تقديم طلب خروج نهائي جديد</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="border-bottom:0">
+  <div class="wrap">
+    <div class="sec-head r">
+      <span class="eyebrow-2">الأسئلة الشائعة</span>
+      <h2>الأسئلة الشائعة</h2>
+      <p>إجابات مختصرة عن أكثر ما يسأل عنه المقيمون قبل طلب الخدمة.</p>
+    </div>
+    <div class="faq">
+      <details class="r"><summary>ما المستندات المطلوبة؟</summary><div class="a">تختلف بحسب حالتك ونوع المعاملة. بعد مراجعة طلبك سنوضح المطلوب تحديدًا، ولن نطلب صور وثائق في أول رسالة.</div></details>
+      <details class="r"><summary>كيف يمكن تقديم الطلب؟</summary><div class="a">راسلنا عبر رسائل الصفحة، واذكر جنسيتك ومدينة إقامتك ووصفًا مختصرًا لحالتك.</div></details>
+      <details class="r"><summary>كيف تتم متابعة الطلب؟</summary><div class="a">نتابع حالة طلبك ونبلغك بالمستجدات التي تصلنا. لا نضمن موعدًا أو نتيجة، فالقرار والمواعيد لدى الجهات المختصة.</div></details>
+      <details class="r"><summary>كم تكلفة الخدمة وكيف يتم الدفع؟</summary><div class="a">الأسعار موضحة في بند «أسعار الخدمات» بالريال السعودي. بعض الخدمات تُدفع على مرحلتين: دفعة عند البدء ودفعة عند استلام الرقم الصادر أو بعد رسالة الخروج. ونؤكد معك الخدمة المناسبة والتكلفة قبل أي دفع.</div></details>
+      <details class="r"><summary>ماذا يحدث بعد أن أرسل رسالتي؟</summary><div class="a">نراجع البيانات التي أرسلتها ونتواصل معك لتأكيد حالتك والخدمة المناسبة والتكلفة. إذا احتاجت حالتك مستندات، سنوضح المطلوب وطريقة إرساله بعد هذا التواصل.</div></details>
+      <details class="r"><summary>كم تستغرق الإجراءات؟</summary><div class="a">تختلف المدة من حالة إلى أخرى بحسب نوع المعاملة ومتطلباتها، ولا يمكن تحديد مدة ثابتة.</div></details>
+      <details class="r"><summary>هل يمكن متابعة طلب تم تقديمه سابقًا؟</summary><div class="a">نعم، يمكننا متابعة طلب سبق تقديمه؛ أرسل طلبك واذكر تفاصيله وسنراجع حالته.</div></details>
+      <details class="r"><summary>هل يلزم زيارة السفارة؟</summary><div class="a">يعتمد ذلك على حالتك ومدينتك ومتطلبات المعاملة. سنوضح لك بعد مراجعة حالتك ما إذا كان يلزم أي حضور، قبل بدء التنفيذ.</div></details>
+      <details class="r"><summary>هل تشمل الخدمة جميع الجنسيات؟</summary><div class="a">نستقبل طلبات المقيمين في السعودية من مختلف الجنسيات، وتُحدد إمكانية الخدمة ومتطلباتها بحسب كل حالة.</div></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-brand"><span class="mark-tile" aria-hidden="true">م</span><b>مُنجِز</b></div>
+    <p>خدمة مساعدة ومتابعة مستقلة للمقيمين في السعودية، وليست جهة حكومية ولا تمثل أي جهة رسمية.</p>
+    <div class="ft-cols">
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#top">الرئيسية</a></li>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#pricing">الأسعار</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li><a href="https://m.me/61597157272596" target="_blank" rel="noopener">رسائل الصفحة</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61597157272596" target="_blank" rel="noopener">فيسبوك</a></li>
+          <li><a href="#" data-modal="modal-privacy">سياسة الخصوصية</a></li>
+          <li><a href="#" data-modal="modal-terms">شروط الاستخدام</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-btm">
+      <span>جميع الحقوق محفوظة © 2026 - مُنجِز للخروج النهائي والخدمات العامة</span>
+      <span>للتواصل والاستفسار: عبر رسائل الصفحة.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+  <div class="bd" data-close></div>
+  <div class="card-m">
+    <button class="x" data-close aria-label="إغلاق">✕</button>
+    <h3 id="privacy-title">سياسة الخصوصية</h3>
+    <ul>
+      <li>نجمع فقط ما ترسله لنا عبر رسائل الصفحة: الاسم الكامل، الجنسية، مدينة الإقامة، رقم هاتف للتواصل، نوع الخدمة المطلوبة، ووصفًا مختصرًا للحالة.</li>
+      <li>تُستخدم بياناتك لمعالجة طلبك والتواصل معك بشأنه، وقد تُستخدم البيانات اللازمة فقط عند تنفيذ المعاملة التي اتفقت عليها.</li>
+      <li>تُحفظ البيانات اللازمة لمعالجة الطلب والتواصل بشأنه، ويمكنك طلب حذفها عبر رسائل الصفحة في أي وقت.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="modal" id="modal-terms" role="dialog" aria-modal="true" aria-labelledby="terms-title">
+  <div class="bd" data-close></div>
+  <div class="card-m">
+    <button class="x" data-close aria-label="إغلاق">✕</button>
+    <h3 id="terms-title">شروط الاستخدام</h3>
+    <ul>
+      <li>هذه الخدمة خدمة مساعدة ومتابعة مستقلة، وليست جهة حكومية، ولا تمثل وزارة الداخلية أو وزارة الموارد البشرية والتنمية الاجتماعية، ولا تدّعي أي اعتماد حكومي.</li>
+      <li>إمكانية إتمام الإجراءات دون مراجعة السفارة أو الجهات المختصة تعتمد على نوع المعاملة ومتطلباتها.</li>
+      <li>تُحدد تفاصيل الخدمة والتكلفة وطريقة الدفع بعد مراجعة حالتك وقبل بدء التنفيذ، ولا يُطلب دفع قبل الاتفاق على هذه التفاصيل.</li>
+      <li>أنت مسؤول عن صحة البيانات التي تقدمها؛ فالبيانات غير الصحيحة قد تؤخر معالجة طلبك.</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* sticky header state */
+  var hdr = document.getElementById('hdr');
+  var onScroll = function(){ hdr.classList.toggle('scrolled', window.scrollY > 8); };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* reveal on scroll */
+  var items = document.querySelectorAll('.r');
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function(el, i){
+      el.style.transitionDelay = Math.min(i % 4, 3) * 60 + 'ms';
+      io.observe(el);
+    });
+  }
+
+  /* modals */
+  document.querySelectorAll('[data-modal]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      var m = document.getElementById(el.getAttribute('data-modal'));
+      if (m) m.classList.add('open');
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(el){
+    el.addEventListener('click', function(){ el.closest('.modal').classList.remove('open'); });
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') document.querySelectorAll('.modal.open').forEach(function(m){ m.classList.remove('open'); });
+  });
+})();
+</script>
+</body>
+</html>
